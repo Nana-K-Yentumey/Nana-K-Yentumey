@@ -20,10 +20,15 @@ Python · GitHub Actions
 - A Claude skill that makes AI coding agents follow professional standards for code, tests and git.
 - Backed by tested validators (commit lint, preflight, repository audit) that catch rule breaks in AI-generated work.
 
-### [Pulse Check API](https://github.com/Nana-K-Yentumey/Pulse-Check-API): device monitoring service
-Python · FastAPI
+### [Recommend Something](https://github.com/Nana-K-Yentumey/recommend-something.git): 
+Node.js · npm · AWS SAM CLI and AWS CLI · Expo Go for SDK 58 
 
-- REST API with per-device watchdog timers that marks silent devices as down and raises alerts.
+- An Android app with one button: tap it and get one movie, series, anime or
+manga to try, with a poster, synopsis, rating and where to stream, rent or buy
+it.
+- The app (Expo, in `app/`) calls one AWS Lambda (in `api/`), which picks a
+random title from TMDB or AniList and keeps the TMDB token off the phone.
+Books, taste profiles and feedback are planned; see [PLAN.md](PLAN.md).
 
 ## Engineering work at AmaliTech
 
